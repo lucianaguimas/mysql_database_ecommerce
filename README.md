@@ -20,3 +20,8 @@ Este projeto lógico foi desenvolvido dentro do curso da DIO, com o intuito de r
 • Definir condições de filtros aos grupos – HAVING Statement
 
 • Criar junções entre tabelas para fornecer uma perspectiva mais complexa dos dados
+
+-----------------------------------------------------------------------------------------
+<img width="953" height="971" alt="Ecommerce_Relacional_Esquema" src="https://github.com/user-attachments/assets/b62b918c-b53d-4e04-9b7c-30d9111d1f9f" />
+
+
